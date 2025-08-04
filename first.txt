@@ -5,3 +5,4 @@ Gitの練習をして言います
 ・git commit
 ・git rm
 ・git status
+・git diff
